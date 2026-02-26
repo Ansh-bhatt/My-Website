@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MY WEBSITE — A luxury creative tech brand experience. Explore cinematic technology, bold design, and premium innovation." />
+  <title>MY WEBSITE — Creative Tech Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="logo-my">MY</span>
+        <span class="logo-website">WEBSITE</span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <p class="loader-tagline">Crafting Digital Excellence</p>
+    </div>
+    <div class="loader-particles" id="loader-particles"></div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="nav-logo-my">MY</span><span class="nav-logo-site">WEBSITE</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#showcase" class="nav-link">Showcase</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-cta" id="nav-cta">Get Started</button>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-noise"></div>
+
+    <!-- Floating ambient orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Floating particles -->
+    <div class="hero-particles" id="hero-particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">Creative Tech Brand · Est. 2024</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="title-line line-1">DEFINE</span>
+        <span class="title-line line-2">THE</span>
+        <span class="title-line line-3 title-accent">FUTURE.</span>
+      </h1>
+      <p class="hero-sub">
+        Where technology meets artistry. We craft cinematic digital experiences<br/>
+        that push the boundaries of <em>what's possible.</em>
+      </p>
+      <div class="hero-cta-group">
+        <a href="#showcase" class="btn btn-primary">
+          <span>Explore Work</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+          <span>Contact Us</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="200">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12">0</span><span class="stat-unit">+</span>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-device-container">
+        <div class="hero-device-glow"></div>
+        <img src="images/hero_laptop.png" alt="Premium tech device" class="hero-device" id="hero-device" />
+        <div class="hero-device-reflection"></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="about-bg"></div>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left reveal-left">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>WHO WE ARE</span>
+          </div>
+          <h2 class="section-title">Boldly Crafted.<br/><em class="red-italic">Fearlessly</em> Built.</h2>
+          <p class="about-text">
+            We are a collective of designers, technologists, and visionaries who believe that the future belongs to those who dare to imagine it differently. Our work lives at the intersection of art and engineering.
+          </p>
+          <p class="about-text">
+            Every pixel, every interaction, every experience we create is engineered with intent — to inspire, to disrupt, and to leave a lasting impression.
+          </p>
+          <div class="about-badges">
+            <span class="badge">Award Winning</span>
+            <span class="badge">Global Team</span>
+            <span class="badge">Full Stack</span>
+            <span class="badge">Luxury Tier</span>
+          </div>
+        </div>
+        <div class="about-right reveal-right">
+          <div class="about-card glass-card">
+            <div class="about-card-inner">
+              <div class="about-card-icon">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              </div>
+              <h3>10+ Years</h3>
+              <p>of pushing creative boundaries and redefining digital experiences for global brands.</p>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+          <div class="about-visual">
+            <div class="about-img-wrap">
+              <img src="images/monitor.png" alt="Premium monitor setup" class="about-img parallax-img" data-speed="0.08" />
+              <div class="about-img-overlay"></div>
+            </div>
+            <div class="about-floating-badge">
+              <span class="badge-num">200+</span>
+              <span class="badge-text">Completed Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH SHOWCASE ===== -->
+  <section id="showcase" class="showcase section">
+    <div class="showcase-bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>FEATURED TECH</span>
+        </div>
+        <h2 class="section-title">Our <em class="red-italic">Signature</em><br/>Devices</h2>
+        <p class="section-desc">Handpicked premium technology that powers the world's most ambitious creative projects.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <!-- Card 1 -->
+        <div class="showcase-card glass-card reveal-up" style="--delay:0.1s">
+          <div class="card-img-wrap">
+            <img src="images/hero_laptop.png" alt="MacBook Pro" class="card-img" />
+            <div class="card-img-overlay"></div>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Laptop</span>
+            <h3 class="card-title">ProBook Elite</h3>
+            <p class="card-desc">The ultimate creative powerhouse. M-series chip, stunning Liquid Retina XDR display.</p>
+            <div class="card-specs">
+              <span class="spec">M3 Pro Chip</span>
+              <span class="spec">64GB RAM</span>
+              <span class="spec">2TB SSD</span>
+            </div>
+            <a href="#" class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="showcase-card glass-card reveal-up" style="--delay:0.2s">
+          <div class="card-img-wrap">
+            <img src="images/camera.png" alt="Cinema Camera" class="card-img" />
+            <div class="card-img-overlay"></div>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Camera</span>
+            <h3 class="card-title">CineCapture R5</h3>
+            <p class="card-desc">Cinema-grade mirrorless. 8K RAW recording, AI-powered autofocus, and unmatched dynamic range.</p>
+            <div class="card-specs">
+              <span class="spec">8K RAW</span>
+              <span class="spec">45MP Sensor</span>
+              <span class="spec">AI AF</span>
+            </div>
+            <a href="#" class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="showcase-card glass-card reveal-up" style="--delay:0.3s">
+          <div class="card-img-wrap">
+            <img src="images/headphones.png" alt="Premium Headphones" class="card-img" />
+            <div class="card-img-overlay"></div>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Audio</span>
+            <h3 class="card-title">SoundScape Pro</h3>
+            <p class="card-desc">Studio-grade wireless headphones. Adaptive ANC, lossless audio, 40-hour battery life.</p>
+            <div class="card-specs">
+              <span class="spec">Lossless Audio</span>
+              <span class="spec">ANC+</span>
+              <span class="spec">40h Battery</span>
+            </div>
+            <a href="#" class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="showcase-card glass-card reveal-up" style="--delay:0.4s">
+          <div class="card-img-wrap">
+            <img src="images/tablet.png" alt="Creative Tablet" class="card-img" />
+            <div class="card-img-overlay"></div>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Tablet</span>
+            <h3 class="card-title">Canvas Ultra</h3>
+            <p class="card-desc">The artist's ultimate digital canvas. 2K OLED, pressure-sensitive stylus with zero latency.</p>
+            <div class="card-specs">
+              <span class="spec">2K OLED</span>
+              <span class="spec">Stylus</span>
+              <span class="spec">0ms Latency</span>
+            </div>
+            <a href="#" class="card-link">View Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></a>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section">
+    <div class="services-bg"></div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>WHAT WE DO</span>
+        </div>
+        <h2 class="section-title">Services Built<br/>for <em class="red-italic">Excellence</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-item reveal-up" style="--delay:0.05s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m8 21 4-4 4 4"/><path d="M12 17v4"/></svg>
+          </div>
+          <h3 class="service-title">UI/UX Design</h3>
+          <p class="service-desc">Bespoke, research-driven interfaces that convert and inspire. Every pixel has a purpose.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-item reveal-up" style="--delay:0.1s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">Blazing-fast, scalable web applications built with cutting-edge technology stacks.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-item reveal-up" style="--delay:0.15s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m15 14-5-5-5 5"/><path d="M20 19V9a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v10"/><circle cx="12" cy="7" r="1"/></svg>
+          </div>
+          <h3 class="service-title">Brand Identity</h3>
+          <p class="service-desc">Crafting visual languages that resonate, endure, and define your market position.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-item reveal-up" style="--delay:0.2s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+          </div>
+          <h3 class="service-title">Motion & Film</h3>
+          <p class="service-desc">Cinematic brand films, motion graphics, and 3D visualizations that move audiences.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-item reveal-up" style="--delay:0.25s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="service-title">Digital Strategy</h3>
+          <p class="service-desc">Data-driven digital growth strategies that accelerate your presence and bottom line.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-item reveal-up" style="--delay:0.3s">
+          <div class="service-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          </div>
+          <h3 class="service-title">Content Creation</h3>
+          <p class="service-desc">Editorial-grade content that tells your story with clarity, emotion, and impact.</p>
+          <div class="service-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>PORTFOLIO</span>
+        </div>
+        <h2 class="section-title">A Glimpse of<br/>Our <em class="red-italic">World</em></h2>
+      </div>
+      <div class="gallery-grid reveal-up">
+        <div class="gallery-item gallery-item--large" data-index="0">
+          <img src="images/monitor.png" alt="Monitor Setup" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Workstation</span>
+            <h4 class="gallery-title">Dual UltraWide<br/>Pro Station</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-index="1">
+          <img src="images/camera.png" alt="Camera" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Camera</span>
+            <h4 class="gallery-title">CineCapture<br/>Edition</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-index="2">
+          <img src="images/headphones.png" alt="Headphones" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Audio</span>
+            <h4 class="gallery-title">SoundScape<br/>Wireless</h4>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide" data-index="3">
+          <img src="images/hero_laptop.png" alt="Laptop" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Laptop</span>
+            <h4 class="gallery-title">ProBook Elite<br/>Cinematic Grade</h4>
+          </div>
+        </div>
+        <div class="gallery-item" data-index="4">
+          <img src="images/tablet.png" alt="Tablet" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Tablet</span>
+            <h4 class="gallery-title">Canvas<br/>Ultra</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <span>DESIGN · DEVELOP · INNOVATE · CREATE · INSPIRE · DEFINE · DISRUPT · ELEVATE · </span>
+      <span>DESIGN · DEVELOP · INNOVATE · CREATE · INSPIRE · DEFINE · DISRUPT · ELEVATE · </span>
+    </div>
+  </div>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="contact-bg"></div>
+    <div class="orb orb-contact-1"></div>
+    <div class="orb orb-contact-2"></div>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left reveal-left">
+          <div class="section-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>GET IN TOUCH</span>
+          </div>
+          <h2 class="section-title">Let's Build<br/>Something <em class="red-italic">Epic.</em></h2>
+          <p class="contact-desc">Ready to take your brand to cinema-quality standards? We'd love to hear about your vision.</p>
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.76 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.68 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.29 6.29l1.62-1.62a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+1 (555) 000-0001</span>
+            </div>
+            <div class="contact-info-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>hello@mywebsite.com</span>
+            </div>
+            <div class="contact-info-item">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>San Francisco, CA</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.713 5.982zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right reveal-right">
+          <form class="contact-form glass-card" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Send Message</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+            <div class="card-glow"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-logo">
+          <span class="nav-logo-my">MY</span><span class="nav-logo-site">WEBSITE</span>
+        </div>
+        <p class="footer-tagline">Redefining the boundaries of digital excellence.</p>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 MY WEBSITE. All rights reserved. Crafted with passion.</p>
+        <p>Privacy Policy · Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
